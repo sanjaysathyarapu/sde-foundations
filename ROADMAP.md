@@ -19,7 +19,7 @@ The order runs from easy to deep. Each row is one entry, about a 15–20 minute 
 | 007 | Serialization and deserialization: JSON, schemas, pitfalls | BE | done |
 | 008 | Validation and transformation: where and why | BE | done |
 | 009 | Authentication: sessions vs tokens (JWT), cookies, storage | BE | done |
-| 010 | Password storage: hashing, salting, slow hashes | BE | planned |
+| 010 | Password storage: hashing, salting, slow hashes | BE | done |
 | 011 | Authorization models: RBAC, ABAC, ReBAC | BE | planned |
 | 012 | AG: The streak agent as a system: stateless runs and external state | AG | planned |
 | 013 | Middleware and the request pipeline | BE | planned |
