@@ -21,7 +21,7 @@ The order runs from easy to deep. Each row is one entry, about a 15–20 minute 
 | 009 | Authentication: sessions vs tokens (JWT), cookies, storage | BE | done |
 | 010 | Password storage: hashing, salting, slow hashes | BE | done |
 | 011 | Authorization models: RBAC, ABAC, ReBAC | BE | done |
-| 012 | AG: The streak agent as a system: stateless runs and external state | AG | planned |
+| 012 | AG: The streak agent as a system: stateless runs and external state | AG | in-review |
 | 013 | Middleware and the request pipeline | BE | planned |
 | 014 | Request context: correlation IDs, per-request state | BE | planned |
 | 015 | Layered architecture: controller → service → repository | BE | planned |
