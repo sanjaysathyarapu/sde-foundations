@@ -27,6 +27,7 @@ The ordered topic list and progress live in [ROADMAP.md](ROADMAP.md). The entry 
 
 | # | Date | Entry | Track |
 |---|---|---|---|
+| 012 | 2026-12-12 | [The streak agent as a system: stateless runs and external state](04-agent-engineering/012-stateless-agent-runs/) | AG |
 | 011 | 2026-12-09 | [Authorization models: RBAC, ABAC, ReBAC](01-backend-first-principles/011-authorization/) | BE |
 | 010 | 2026-12-07 | [Password storage: hashing, salting, slow hashes](01-backend-first-principles/010-password-storage/) | BE |
 | 009 | 2026-12-05 | [Authentication: sessions vs tokens (JWT), cookies, storage](01-backend-first-principles/009-authentication/) | BE |
