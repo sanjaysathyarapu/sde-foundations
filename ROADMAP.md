@@ -24,7 +24,7 @@ The order runs from easy to deep. Each row is one entry, about a 15–20 minute 
 | 012 | AG: The streak agent as a system: stateless runs and external state | AG | done |
 | 013 | Middleware and the request pipeline | BE | done |
 | 014 | Request context: correlation IDs, per-request state | BE | done |
-| 015 | Layered architecture: controller → service → repository | BE | in-review |
+| 015 | Layered architecture: controller → service → repository | BE | done |
 | 016 | AG: Idempotent jobs: why a rerun must not double-merge | AG | planned |
 | 017 | REST API design: resources, naming, pagination | BE | planned |
 | 018 | Idempotency keys for unsafe operations | BE | planned |
