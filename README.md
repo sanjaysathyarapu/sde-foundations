@@ -27,6 +27,7 @@ The ordered topic list and progress live in [ROADMAP.md](ROADMAP.md). The entry 
 
 | # | Date | Entry | Track |
 |---|---|---|---|
+| 016 | 2026-12-19 | [Idempotent jobs: why a rerun must not double-merge](04-agent-engineering/016-idempotent-jobs/) | AG |
 | 015 | 2026-12-15 | [Layered architecture: controller → service → repository](01-backend-first-principles/015-layered-architecture/) | BE |
 | 014 | 2026-12-14 | [Request context: correlation IDs, per-request state](01-backend-first-principles/014-request-context/) | BE |
 | 013 | 2026-12-13 | [Middleware and the request pipeline](01-backend-first-principles/013-middleware/) | BE |
