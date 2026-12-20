@@ -25,7 +25,7 @@ The order runs from easy to deep. Each row is one entry, about a 15–20 minute 
 | 013 | Middleware and the request pipeline | BE | done |
 | 014 | Request context: correlation IDs, per-request state | BE | done |
 | 015 | Layered architecture: controller → service → repository | BE | done |
-| 016 | AG: Idempotent jobs: why a rerun must not double-merge | AG | in-review |
+| 016 | AG: Idempotent jobs: why a rerun must not double-merge | AG | done |
 | 017 | REST API design: resources, naming, pagination | BE | planned |
 | 018 | Idempotency keys for unsafe operations | BE | planned |
 | 019 | Error handling: error models, propagation, client contracts | BE | planned |
