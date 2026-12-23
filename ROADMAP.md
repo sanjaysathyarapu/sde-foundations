@@ -27,7 +27,7 @@ The order runs from easy to deep. Each row is one entry, about a 15–20 minute 
 | 015 | Layered architecture: controller → service → repository | BE | done |
 | 016 | AG: Idempotent jobs: why a rerun must not double-merge | AG | done |
 | 017 | REST API design: resources, naming, pagination | BE | done |
-| 018 | Idempotency keys for unsafe operations | BE | planned |
+| 018 | Idempotency keys for unsafe operations | BE | done |
 | 019 | Error handling: error models, propagation, client contracts | BE | planned |
 | 020 | AG: Scheduling and time: cron, time zones, the UTC day boundary | AG | planned |
 | 021 | Configuration management: environments, secrets, 12-factor | BE | planned |

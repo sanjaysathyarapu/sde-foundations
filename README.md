@@ -27,6 +27,7 @@ The ordered topic list and progress live in [ROADMAP.md](ROADMAP.md). The entry 
 
 | # | Date | Entry | Track |
 |---|---|---|---|
+| 018 | 2026-12-23 | [Idempotency keys for unsafe operations](01-backend-first-principles/018-idempotency-keys/) | BE |
 | 017 | 2026-12-21 | [REST API design: resources, naming, pagination](01-backend-first-principles/017-rest-api-design/) | BE |
 | 016 | 2026-12-19 | [Idempotent jobs: why a rerun must not double-merge](04-agent-engineering/016-idempotent-jobs/) | AG |
 | 015 | 2026-12-15 | [Layered architecture: controller → service → repository](01-backend-first-principles/015-layered-architecture/) | BE |
