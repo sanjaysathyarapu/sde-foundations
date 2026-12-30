@@ -29,7 +29,7 @@ The order runs from easy to deep. Each row is one entry, about a 15–20 minute 
 | 017 | REST API design: resources, naming, pagination | BE | done |
 | 018 | Idempotency keys for unsafe operations | BE | done |
 | 019 | Error handling: error models, propagation, client contracts | BE | done |
-| 020 | AG: Scheduling and time: cron, time zones, the UTC day boundary | AG | planned |
+| 020 | AG: Scheduling and time: cron, time zones, the UTC day boundary | AG | in-review |
 | 021 | Configuration management: environments, secrets, 12-factor | BE | planned |
 | 022 | Logging, metrics, tracing: the three pillars of observability | BE | planned |
 | 023 | HTTP caching: Cache-Control, ETag, conditional requests | BE | planned |
