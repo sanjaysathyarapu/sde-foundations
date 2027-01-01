@@ -27,6 +27,7 @@ The ordered topic list and progress live in [ROADMAP.md](ROADMAP.md). The entry 
 
 | # | Date | Entry | Track |
 |---|---|---|---|
+| 022 | 2027-01-01 | [Logging, metrics, tracing: the three pillars of observability](01-backend-first-principles/022-logging-metrics-tracing/) | BE |
 | 021 | 2026-12-31 | [Configuration management: environments, secrets, 12-factor](01-backend-first-principles/021-configuration-management/) | BE |
 | 020 | 2026-12-30 | [Scheduling and time: cron, time zones, the UTC day boundary](04-agent-engineering/020-scheduling-and-time/) | AG |
 | 019 | 2026-12-24 | [Error handling: error models, propagation, client contracts](01-backend-first-principles/019-error-handling/) | BE |
